@@ -1,3 +1,4 @@
+import { Link } from "expo-router";
 import { useState } from "react";
 import { StyleSheet, Text, TouchableOpacity, View } from "react-native";
 
@@ -19,6 +20,11 @@ export default function Index() {
           onPress={dec}>
         <Text style={styles.button_label}> - </Text>
       </TouchableOpacity>
+      <View>
+        <Link href='/arith'>
+          <Text style={{fontSize:24, textAlign: 'center'}}>Go to Arith</Text>
+        </Link>
+      </View>
     </View>
   );
 }
